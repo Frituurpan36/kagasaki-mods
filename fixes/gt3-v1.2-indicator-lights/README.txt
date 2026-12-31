@@ -27,8 +27,7 @@ SHA-256 of each changed block. It does not touch the game itself.
 
 TESTED IN GAME
 Hazard lights front and rear by day (overcast) and night, reversing light,
-brake light, headlights at night.
-NOT CONFIRMED: left/right signal separately, view from 30-50 m, front
-indicators in direct sun with this final version.
+brake light, headlights at night, left/right signal separately, view from
+30-50 m, front indicators in direct sun.
 
 The patch contains only byte differences, no game files or model files.
